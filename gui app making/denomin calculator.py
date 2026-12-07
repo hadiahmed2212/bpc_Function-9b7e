@@ -24,7 +24,7 @@ def topwin():
     top.geometry("600x350+50+50")
     label = Label(top, text="Enter total amount", bg="light grey")
 
-    entry = Entry(topwin)
+    entry = Entry(top)
 
     lbl = Label(top,text="Here are number of notes for each denomination",bg="light grey")
     l1 = Label(top, text="2000", bg="light grey")
